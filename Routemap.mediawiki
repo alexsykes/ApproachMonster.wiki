@@ -12,3 +12,4 @@ Data additions
 Flight models
 * add destination field
 * Add Incoming/Outgoing 
+* Add DCT to navaid
