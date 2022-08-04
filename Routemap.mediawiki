@@ -2,6 +2,7 @@ Planned development
 
 UI Improvements
 Flight controls - increment/decrement in 1, 10 // -1, -10 steps for FL, Velocity, Vector
+Research Drawables
 
 Prefs
 * Active approach/departure
