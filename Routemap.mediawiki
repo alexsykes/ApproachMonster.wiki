@@ -7,6 +7,6 @@ Prefs
 * Active approach/departure
 
 Data additions
-Flight models 
+Flight models
 * add destination field
 * Add Incoming/Outgoing 
