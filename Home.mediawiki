@@ -1,3 +1,5 @@
 Welcome to the ApproachMonster wiki!
 
 [[Routemap]]
+
+[[ControlFragment]]
